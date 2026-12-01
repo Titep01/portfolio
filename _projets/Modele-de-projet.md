@@ -1,14 +1,14 @@
----
-title: "Mon premier projet"
-description: "Une phrase qui donne envie de cliquer."
-date: 2026-10-10
+<!--
+title: "Modèle de projet"
+description: "Phrase catchy"
+date: AAAA-MM-JJ
 icon: bot                        # icône de la carte si pas d'image : https://lucide.dev/icons/
 # image: /assets/images/mon-projet.jpg   # image de la carte (format 16:9 conseillé)
-statut: "En cours"               # En cours / Terminé / En pause…
-cadre: "Projet I1 — MakerSpace"
-equipe: "4 personnes"
-tags: [robotique, électronique]  # servent aux filtres de la page Projets
----
+statut: "En cours - Terminé - En Pause"               # En cours / Terminé / En pause…
+cadre: "Projet ...."
+equipe: "1 personne"
+tags: [Robotique, Modélisation]  # servent aux filtres de la page Projets
+--->
 
 ## Contexte
 
@@ -16,7 +16,7 @@ Pourquoi ce projet ? Dans quel cadre (cours, club, perso) ? Quel était le besoi
 
 ## Mon rôle
 
-Ce que **j'ai** fait personnellement dans l'équipe : c'est ce qui montre ce que tu sais faire.
+Ce que j’ai fait personnellement dans l’équipe : c’est ce qui montre ce que tu sais faire.
 
 ## Démarche
 

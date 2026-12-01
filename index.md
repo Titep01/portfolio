@@ -7,5 +7,4 @@ title: Accueil
 
 ## Bienvenue !
 
-Écris ici quelques lignes pour te présenter : ta formation, ce qui te motive, le type de projets que tu aimes mener.
-Les projets et les news les plus récents s'affichent automatiquement en dessous.
+Je suis Emrick PETIT, actuellement étudiant en 2ème année d'école d'ingénieur à Unilasalle-Amiens. Ce portfolio contient mon parcours scolaire et professionel ainsi que les projets auquel j'ai contribué. N'hésitez pas à faire un tour régulièrement car je met à jour mes projets en cours régulièrement !

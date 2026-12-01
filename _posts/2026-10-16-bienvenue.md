@@ -1,8 +1,8 @@
----
+<!---
 title: "Bienvenue sur mon site !"
 description: "Premier article : pourquoi ce site et ce que vous y trouverez."
 categories: [news]
----
+--->
 
 Ceci est mon premier article. Le blog me sert à publier des **news** et à tenir mon **journal de bord** de projet.
 

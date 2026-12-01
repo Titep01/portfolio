@@ -10,14 +10,15 @@
 title: "Emrick PETIT"                       # nom affiché dans la barre du haut
 description: "Portfolio d'Emrick PETIT - Étudiant de 2ème année en école d'ingénieur"
 lang: fr
-couleur: turquoise                            # rouge, bleu, vert, violet, orange, turquoise, rose, gris
+couleur: violet                           # rouge, bleu, vert, violet, orange, turquoise, rose, gris
                                           # ou un code entre guillemets : "#0057b8" (partie 10 du guide)
+favicon: assets/images/favicon_P.png      # Pour changer le logo de l'onglet (laisser vide pour )
 
 # --- Adresse du site -------------------------------------------------
 # Cas 1 : ton dépôt s'appelle  pseudo.github.io  -> baseurl: ""
 # Cas 2 : ton dépôt s'appelle  portfolio         -> baseurl: "/portfolio"
 url: "https://pseudo.github.io"           # remplace "pseudo" par ton identifiant GitHub
-baseurl: "/portfolio"
+baseurl: ""
 
 # --- Toi ---------------------------------------------------------------
 author:
@@ -37,9 +38,10 @@ author:
       icon: "mail"
       url: "mailto:emrick.p2007@gmail.com"
 
-# --- Thème (ne pas modifier sauf consigne de l'enseignant) -------------
+# --- Thème (ne pas modifier sauf sûr) -------------
 remote_theme: Makerspace-Amiens/portfolio-theme@v26.11.16-02
 
+skip_initial_build: false
 plugins:
   - jekyll-remote-theme
   - jekyll-feed

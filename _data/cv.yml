@@ -31,11 +31,32 @@ sections:
     icon: briefcase
     elements:
       - periode: "Été 2026"
-        titre: "Stage ou job d'été"
-        organisme: "Entreprise"
+        titre: "Opérateur machine de conditionnement mécanique - Intérim"
+        organisme: "Idemia Secure Transaction"
+        type de poste: "Interim"
         description: |
-          - Mission principale
-          - Ce que j'ai appris
+          - Réglage et conduite de machines de mise sous plis de cartes bancaire 
+          - Maintenance de 1er niveau
+          - Travail dans un milieu de haute sécurité et confidentialité
+          
+  - titre: "Engagement"
+    icon: users
+    elements:
+      - periode: "2026 - aujourd'hui"
+        titre: "Responsable Développement Durable et Responsabilité Sociétale (DD&RS)"
+        organisme: "UniMakers"
+        description: |
+          Membre actif et responsable des action environementales et de limitation des déchets au sein d'une association de robotique
+      - periode: "2026 - aujourd'hui"
+        titre: "Trésorier"
+        organisme: "UniSoft"
+        description: |
+          Gestion de l’inventaire et de la trésorerie d’une association d’airsoft
+      - periode: "2018 - 2022"
+        titre: "Membre du réseau Sentinelle"
+        organisme: Collège de Péron (01)
+        description: 
+          Formé et sensibilisé pour la lutte contre le harcèlement scolaire et professionnel
 
 langues:
   - langue: "Français"
@@ -45,5 +66,6 @@ langues:
   - langue: "Allemand"
     niveau: "B1"
 
-outils: ["Onshape", "KiCad", "Python"]
-interets: ["Robotique", "Impression 3D"]
+outils: ["Onshape", "KiCad", "C", "C++", "Bases d'HTML"]
+interets: ["Robotique", "Impression 3D", "Modélisation"]
+savoir-être: ["Curieux", "Responsable", Créatif]
