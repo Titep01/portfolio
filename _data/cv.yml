@@ -66,6 +66,6 @@ langues:
   - langue: "Allemand"
     niveau: "B1"
 
-outils: ["Onshape", "KiCad", "C", "C++", "Bases d'HTML"]
+outils: ["Onshape", "KiCad", "C", "C++", "Markdown", "Bases d'HTML"]
 interets: ["Robotique", "Impression 3D", "Modélisation"]
 savoir-être: ["Curieux", "Responsable", Créatif]
