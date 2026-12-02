@@ -47,7 +47,7 @@ La base inférieurs du chassis est faite pour être une plaque d'acrylique de di
 
 J'ai aussi modélisé deux colonnes qui serviront de points de fixations pour les étages supérieurs. Ils agissent en ralonge du pare-choc et fixent les plaques des moteurs.
 
-{% include modele3d.html src="../../assets/models/Assemblage_PAMI_1-3.glb" titre="PAMI étage 1" %}
+{% include modele3d.html src="/assets/models/Assemblage_PAMI_1-3.glb" titre="PAMI étage 1" %}
 
 ### Étage 2 - Carte électronique et actionneur
 
@@ -59,7 +59,7 @@ Le troisième et dernier étage est principalement vide car il ne sert qu'a él�
 
 J'ai aussi voulu ajouter un capot afin de pouvoir ouvrir l'avant et accéder à la carte électronique tout en ne la laissant pas exposée pendant le match.
 
-{% include modele3d.html src="../../assets/models/Assemblage-PAM_v1.glb" titre="PAMI V1.0" %}
+{% include modele3d.html src="/assets/models/Assemblage-PAM_v1.glb" titre="PAMI V1.0" %}
 
 ## Modélisation PAMI V2.0
 
@@ -73,10 +73,10 @@ J'ai donc revu ces deux points afin de corriger ces problèmes.
 
 Le toit de l'étage 2 est maintenant étendu sur tout le PAMI laissant cependant suffisament de place pour passer les cables. Les fixation du capot se trouve maintenant en bas et le capot lui même est devenu une plaque droite plus simple à découper qu'à imprimer en courber.
 
-{% include modele3d.html src="../../assets/models/Assemblage_PAMI_2-3.glb" titre="PAMI V2.0 étage 2" %}
+{% include modele3d.html src="/assets/models/Assemblage_PAMI_2-3.glb" titre="PAMI V2.0 étage 2" %}
 
 ### Modification de l'étage 3
 
 L'étage 3 s'est aussi étendu sur toute la surface du PAMI maintenu par des entretoises. Un trou pour le verrou du capot a aussi été ajouté.
 
-{% include modele3d.html src="../../assets/models/Assemblage-PAMI_v2.glb" titre="PAMI V2.0 complet" %}
+{% include modele3d.html src="/assets/models/Assemblage-PAMI_v2.glb" titre="PAMI V2.0 complet" %}
