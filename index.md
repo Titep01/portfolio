@@ -7,4 +7,4 @@ title: Accueil
 
 ## Bienvenue !
 
-Je suis Emrick PETIT, actuellement étudiant en 2ème année d'école d'ingénieur à Unilasalle-Amiens. Ce portfolio contient mon parcours scolaire et professionel ainsi que les projets auquel j'ai contribué. N'hésitez pas à faire un tour régulièrement car je met à jour mes projets en cours régulièrement !
+Je suis Emrick PETIT, actuellement étudiant en 2e année d'école d'ingénieur à UniLaSalle Amiens. Ce portfolio présente mon parcours scolaire et professionnel ainsi que les projets auxquels j'ai contribué. N'hésitez pas à revenir régulièrement, car je mets mes projets en cours à jour !

@@ -17,14 +17,14 @@ sections:
         description: |
           - Électronique théorique et pratique
           - Mathématiques
-          - Microcontôleur et robotique mobile
+          - Microcontrôleur et robotique mobile
           - Prototypage et gestion de projets
       - periode: "2025"
         titre: "Baccalauréat général"
         organisme: "Cité Scolaire Intertationale Ferney-Voltaire - Site Saint-Genis-Pouilly"
         description:  |
           - Spécialités : Mathématiques - Physique
-          - Mention bien - Section Européenne (Anglais) 
+          - Mention bien - Section européenne (anglais)
 
 
   - titre: "Expériences"
@@ -33,10 +33,12 @@ sections:
       - periode: "Été 2026"
         titre: "Opérateur machine de conditionnement mécanique - Intérim"
         organisme: "Idemia Secure Transaction"
-        type de poste: "Interim"
+        type de poste: "Intérim"
         description: |
-          - Réglage et conduite de machines de mise sous plis de cartes bancaire 
-          - Maintenance de 1er niveau
+          - Conduite de machines de mise sous pli de cartes bancaires
+          - Réglage de robots industriels d'emballage
+          - Maintenance de premier niveau
+          - Contrôle qualité et traçabilité
           - Travail dans un milieu de haute sécurité et confidentialité
           
   - titre: "Engagement"
@@ -46,7 +48,7 @@ sections:
         titre: "Responsable Développement Durable et Responsabilité Sociétale (DD&RS)"
         organisme: "UniMakers"
         description: |
-          Membre actif et responsable des action environementales et de limitation des déchets au sein d'une association de robotique
+          Membre actif et responsable des actions environnementales et de la limitation des déchets au sein d'une association de robotique
       - periode: "2026 - aujourd'hui"
         titre: "Trésorier"
         organisme: "UniSoft"
@@ -54,9 +56,9 @@ sections:
           Gestion de l’inventaire et de la trésorerie d’une association d’airsoft
       - periode: "2018 - 2022"
         titre: "Membre du réseau Sentinelle"
-        organisme: Collège de Péron (01)
-        description: 
-          Formé et sensibilisé pour la lutte contre le harcèlement scolaire et professionnel
+        organisme: "Collège de Péron (01)"
+        description: |
+          Formé et sensibilisé à la lutte contre le harcèlement scolaire et professionnel
 
 langues:
   - langue: "Français"
@@ -66,6 +68,6 @@ langues:
   - langue: "Allemand"
     niveau: "B1"
 
-outils: ["Onshape", "KiCad", "C", "C++", "Markdown", "Bases d'HTML"]
+outils: ["Onshape", "KiCad", "VS-Code", "C", "C++", "Python", "Markdown", "Bases d'HTML", "Suite Microsoft"]
 interets: ["Robotique", "Impression 3D", "Modélisation"]
 savoir-être: ["Curieux", "Responsable", Créatif]
