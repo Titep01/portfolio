@@ -11,7 +11,7 @@
 - title: "Blog"
   url: /blog/
   icon: newspaper
-- title: "Docs"
-  url: /docs/
-  icon: book-open
+#- title: "Docs"
+# url: /docs/
+# icon: book-open
 

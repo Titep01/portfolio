@@ -64,8 +64,8 @@ J'ai aussi voulu ajouter un capot afin de pouvoir ouvrir l'avant et accéder à 
 ## Modélisation PAMI V2.0
 
 Après avoir partagé ma moldélisation auprès des responsables du makerspace (merci à eux), plusieurs points ont été évoqués :
-- Le haut n'est pas assez large et pourrais être décompté du périmètre et trop ouvert
-- Le capot n'est pas pratique tel-quel
+- Le haut n'est pas assez large et pourrais être décompté du périmètre, il est aussi trop ouvert.
+- Le capot n'est pas pratique tel-quel.
 
 J'ai donc revu ces deux points afin de corriger ces problèmes.
 
